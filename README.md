@@ -33,18 +33,25 @@ What we will do:
 
 **Step 6:** Run `.\start-kafka.bat` and leave this terminal running.
 
-**Terminal 2**
 
-**Step 7:** Keep Terminal 1 running and open a new terminal in `D:\kafka` the same way.
+**Terminal 2**
+Opens automatically when you run Step 6. It runs the Kafka web UI, so don't close it.
+
+
+**Terminal 3**
+
+**Step 7:** Keep Terminals 1 and 2 running and open a new terminal in `D:\kafka` the same way.
 
 **Step 8:** Run `.\create-topic.bat`
 
 **Step 9:** Run `python payment-service\payment_requested_consumer.py` and leave it running.
 
-**Terminal 3**
 
-**Step 10:** Keep Terminals 1 and 2 running and open another new terminal in `D:\kafka`.
+**Terminal 4**
+
+**Step 10:** Keep Terminals 1, 2 and 3 running and open another new terminal in `D:\kafka`.
 
 **Step 11:** Run `python order-service\payment_requested_producer.py`
+
 
 **Note:** Steps 1 to 5 are one-time. Next time, start at Step 6. Step 8 is also only needed once, because the topic is kept.
