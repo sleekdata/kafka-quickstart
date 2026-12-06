@@ -25,7 +25,7 @@ What we will do:
 
 **Step 2:** Open a terminal in that folder: in File Explorer, click the address bar, type `cmd` and press Enter.
 
-**Step 3:** Run `git clone <your-repo-url> .` (keep the dot at the end).
+**Step 3:** Run `git clone https://github.com/sleekdata/kafka-quickstart.git .` (keep the dot at the end).
 
 **Step 4:** Run `.\check-prereqs.bat`
 
@@ -33,9 +33,13 @@ What we will do:
 
 **Step 6:** Run `.\start-kafka.bat` and leave this terminal running.
 
+<br>
+
 **<ins>Terminal 2</ins>**
 
 Opens automatically when you run Step 6. It runs the Kafka web UI, so don't close it.
+
+<br>
 
 **<ins>Terminal 3</ins>**
 
@@ -44,6 +48,8 @@ Opens automatically when you run Step 6. It runs the Kafka web UI, so don't clos
 **Step 8:** Run `.\create-topic.bat`
 
 **Step 9:** Run `python payment-service\payment_requested_consumer.py` and leave it running.
+
+<br>
 
 **<ins>Terminal 4</ins>**
 
