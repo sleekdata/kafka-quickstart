@@ -58,3 +58,12 @@ Opens automatically when you run Step 6. It runs the Kafka web UI, so don't clos
 **Step 11:** Run `python order-service\payment_requested_producer.py`
 
 **Note:** Steps 1 to 5 are one-time. Next time, start at Step 6. Step 8 is also only needed once, because the topic is kept.
+
+
+---
+
+## Usage
+
+This repo is the property of Sleek Data and is free for personal use. Reusing it to create other public content without prior approval is prohibited.
+
+Visit our channel for more content on Data Engineering, Data Architecture, Data Science, Artificial Intelligence (AI), and Machine Learning (ML): [youtube.com/@sleekdata](https://www.youtube.com/@sleekdata)
