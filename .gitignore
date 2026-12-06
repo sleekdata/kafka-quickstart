@@ -1,0 +1,7 @@
+kafka/
+kafka-ui/
+kafka_*.tgz
+data/
+order-service/order_sequence.txt
+__pycache__/
+*.pyc
