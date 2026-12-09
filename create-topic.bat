@@ -1,6 +1,6 @@
 @echo off
 REM Creates the payment-request topic (Kafka must be running).
-REM To create another topic, change the name in the --topic argument below.
+REM To create another topic, simply replace `payment-request` with the desired topic name below.
 
 cd /d "%~dp0"
 REM Newer Windows has no wmic; setting heap opts makes Kafka skip its wmic check
